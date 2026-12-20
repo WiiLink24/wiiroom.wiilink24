@@ -8,7 +8,6 @@ var images = [
     { src: "graphics/nothing.png", caption: "You'd appreciate an overclock", weight: 4 },
     { src: "graphics/nothing.png", caption: "Spill the Homebrew Tea!", weight: 7 },
     { src: "graphics/nothing.png", caption: "You can’t find it anywhere else!", weight: 8 },
-    { src: "graphics/Logos/sudomemo.png", caption: "Happy Flipnoting!", weight: 6 },
     { src: "graphics/nothing.png", caption: "High or normal quality?", weight: 8 },
     { src: "graphics/nothing.png", caption: "SVGs scare me...", weight: 6 },
     { src: "graphics/Logos/diskette.png", caption: "Hiya! I’m Discette!", weight: 6 },
